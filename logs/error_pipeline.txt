@@ -1,0 +1,2 @@
+[2026-06-17 02:51:25] CRITICAL ERROR EN EL PIPELINE: Error critico: Faltan archivos CSV de origen en la ruta data/raw/
+[2026-06-17 02:52:25] CRITICAL ERROR EN EL PIPELINE: 'utf-8' codec can't decode bytes in position 15-16: invalid continuation byte

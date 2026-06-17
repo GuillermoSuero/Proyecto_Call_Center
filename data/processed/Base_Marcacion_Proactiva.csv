@@ -1,0 +1,12 @@
+Interaction_ID,Customer_ID,Call_Date,Duration_Seconds,Status,Queue,Customer_Name,Segment,Phone_Number,Has_Active_Campaign,Phone_Number_Clean,Interaction_Sequence,Operational_Complexity
+INT_1035,CLI_104,2026-06-07,40,Answered,Retenciones,Ana Torres,Premium,993630708,SI,993630708,1,Baja
+INT_1079,CLI_113,2026-06-02,343,Answered,Ventas,Ramirez Diaz,Gold,991048984,SI,991048984,1,Alta
+INT_1073,CLI_115,2026-06-02,226,Answered,Ventas,Torres Flores,Premium,992504384,SI,992504384,1,Alta
+INT_1087,CLI_116,2026-06-06,82,Answered,Soporte,Vargas Morales,Gold,993230919,SI,993230919,1,Baja
+INT_1093,CLI_121,2026-06-02,137,Answered,Soporte,Alvarez Gomez,Premium,993109818,SI,993109818,1,Baja
+INT_1017,CLI_122,2026-06-03,0,Abandoned,Retenciones,Juarez Gutierrez,Gold,993231785,SI,993231785,1,Nula
+INT_1048,CLI_123,2026-06-02,19,Answered,Soporte,Soto Dominguez,Gold,994853339,SI,994853339,1,Baja
+INT_1037,CLI_131,2026-06-04,203,Answered,Ventas,Ortega Ortega,Premium,994602279,SI,994602279,1,Alta
+INT_1036,CLI_136,2026-06-03,545,Answered,Ventas,Ochoa Ochoa,Gold,997914550,SI,997914550,1,Alta
+INT_1099,CLI_137,2026-06-01,685,Answered,Soporte,Cardona Cardona,Premium,997167294,SI,997167294,1,Alta
+INT_1038,CLI_158,2026-06-01,145,Answered,Soporte,Ibarra Ibarra,Premium,997706971,SI,997706971,1,Baja
