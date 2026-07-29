@@ -4,7 +4,7 @@
   <img src="img\Representación_Caso_Call_Center.png" alt="Arquitectura del Pipeline" width="100%">
 </p>
 
-### Caso Call Center: Pipeline de Procesamiento de Datos (ETL)
+### Proyecto Call Center: Pipeline de Procesamiento de Datos (ETL)
 
 Este proyecto despliega un flujo de procesamiento de datos (ETL) estructurado profesionalmente para el Centro de Contacto de una empresa del rubro Seguro/Banca. El objetivo principal es extraer, consolidar, limpiar y transformar las métricas de telefonía de la plataforma de Call Center cruzándolas con los perfiles comerciales del CRM corporativo, garantizando la disponibilidad de KPIs críticos y bases de marcación optimizadas para tableros de control en Power BI.
 
