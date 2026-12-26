@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portada.jpg" alt="Asesora con audífonos atendiendo una llamada en un call center" width="100%">
+  <img src="assets/portada.svg" alt="Asesora con audífonos atendiendo una llamada en un call center" width="100%">
 </p>
 
 <h1 align="center">ETL de Calidad para Call Center</h1>
@@ -123,7 +123,7 @@ Los resultados quedan en `data/processed/`.
 
 Los nombres, teléfonos y llamadas son referenciales. No se incluyen datos reales ni información confidencial de ninguna empresa.
 
-La foto de portada fue generada con IA y es solo ilustrativa.
+La portada es una ilustración de referencia.
 
 ## Documentación
 
