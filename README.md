@@ -113,7 +113,7 @@ etl-calidad-call-center/
 ## Instalación y uso
 
 ```bash
-git clone https://github.com/GuillermoSuero/etl-calidad-call-center.git
+git clone https://github.com/GuillermoSuero/Proyecto_Call_Center.git etl-calidad-call-center
 cd etl-calidad-call-center
 
 pip install -r requirements.txt
