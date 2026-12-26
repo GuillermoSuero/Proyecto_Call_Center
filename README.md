@@ -1,4 +1,4 @@
-<h1 align="center">Calidad de Llamadas</h1>
+<h1 align="center">Proyecto de Automatización y Calidad de Datos en Call Center</h1>
 <p align="center">Limpia el registro de llamadas de un call center, lo cruza con los clientes y arma la lista de a quién volver a llamar</p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Un registro con errores distorsiona los indicadores y hace perder llamadas. Hay 
 ## Proceso
 
 <p align="center">
-  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Calidad de Llamadas" width="100%">
+  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Proyecto de Automatización y Calidad de Datos en Call Center" width="100%">
 </p>
 
 | Fase | Qué ocurre | Resultado |
@@ -58,7 +58,7 @@ La ficha completa, con responsables, actividades y reglas, está en [docs/proces
 Cada etapa está en su propio archivo dentro de `src/` y `main.py` las ejecuta en orden.
 
 <p align="center">
-  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Calidad de Llamadas" width="100%">
+  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Proyecto de Automatización y Calidad de Datos en Call Center" width="100%">
 </p>
 
 ## Modelo de datos
@@ -66,7 +66,7 @@ Cada etapa está en su propio archivo dentro de `src/` y `main.py` las ejecuta e
 El significado de cada columna está en el [detalle técnico](docs/detalle_tecnico.md).
 
 <p align="center">
-  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Calidad de Llamadas" width="100%">
+  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Proyecto de Automatización y Calidad de Datos en Call Center" width="100%">
 </p>
 
 ## Indicadores
