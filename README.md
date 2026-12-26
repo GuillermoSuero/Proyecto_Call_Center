@@ -1,15 +1,12 @@
+<h1 align="center">Calidad de Llamadas</h1>
+<p align="center">Limpia el registro de llamadas de un call center, lo cruza con los clientes y arma la lista de a quién volver a llamar</p>
+
 <p align="center">
   <img src="assets/portada.svg" alt="Asesora con audífonos atendiendo una llamada en un call center" width="100%">
 </p>
 
-<h1 align="center">ETL de Calidad para Call Center</h1>
-<p align="center">Limpia el registro de llamadas, lo cruza con los clientes y arma la lista de a quién volver a llamar</p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python: 3.x">
-  <img src="https://img.shields.io/badge/pandas-2.2-150458?logo=pandas&logoColor=white" alt="pandas: 2.2">
-  <img src="https://img.shields.io/badge/Excel-openpyxl-217346" alt="Excel: openpyxl">
-  <img src="https://img.shields.io/badge/estado-funcional-16A34A" alt="estado: funcional">
+  <img src="assets/logos.svg" alt="Herramientas: Python, pandas, Regex (re), openpyxl, Jupyter, Power BI" height="56">
 </p>
 
 | Ficha |  |
@@ -22,7 +19,7 @@
 
 ## Contenido
 
-[Resumen](#resumen) · [Problema de negocio](#problema-de-negocio) · [Cómo funciona](#cómo-funciona) · [Arquitectura](#arquitectura) · [Modelo de datos](#modelo-de-datos) · [Indicadores](#indicadores) · [Tecnologías](#tecnologías) · [Estructura](#estructura-del-repositorio) · [Uso](#instalación-y-uso) · [Estado](#estado-del-proyecto) · [Datos](#datos-de-referencia) · [Documentación](#documentación) · [Autor](#autor)
+[Resumen](#resumen) · [Problema de negocio](#problema-de-negocio) · [Proceso](#proceso) · [Arquitectura](#arquitectura) · [Modelo de datos](#modelo-de-datos) · [Indicadores](#indicadores) · [Tecnologías](#tecnologías) · [Estructura](#estructura-del-repositorio) · [Uso](#instalación-y-uso) · [Estado](#estado-del-proyecto) · [Datos](#datos-de-referencia) · [Documentación](#documentación) · [Autor](#autor)
 
 ## Resumen
 
@@ -41,18 +38,27 @@ Un registro con errores distorsiona los indicadores y hace perder llamadas. Hay 
 | ¿El cliente ya había llamado antes? | Numera sus llamadas por fecha |
 | ¿A quién conviene llamar primero? | Filtra Premium y Gold con campaña activa, sin repetir clientes |
 
-## Cómo funciona
+## Proceso
 
 <p align="center">
-  <img src="assets/diagrama_como_funciona.svg" alt="Cómo funciona: ETL de Calidad para Call Center" width="100%">
+  <img src="assets/diagrama_proceso.svg" alt="Diagrama de proceso: Calidad de Llamadas" width="100%">
 </p>
+
+| Fase | Qué ocurre | Resultado |
+| :--- | :--- | :--- |
+| **1 · Preparación** | Se exportan los dos archivos y se comprueba que existan | Archivos listos |
+| **2 · Transformación** | Se corrigen, unen y clasifican los datos | Llamadas consolidadas |
+| **3 · Análisis y control** | Se calculan indicadores y se revisa la lista de clientes | Lista de marcación |
+| **4 · Cierre** | Se llama a cada cliente | Cliente contactado |
+
+La ficha completa, con responsables, actividades y reglas, está en [docs/proceso.md](docs/proceso.md).
 
 ## Arquitectura
 
 Cada etapa está en su propio archivo dentro de `src/` y `main.py` las ejecuta en orden.
 
 <p align="center">
-  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: ETL de Calidad para Call Center" width="100%">
+  <img src="assets/diagrama_arquitectura.svg" alt="Arquitectura: Calidad de Llamadas" width="100%">
 </p>
 
 ## Modelo de datos
@@ -60,7 +66,7 @@ Cada etapa está en su propio archivo dentro de `src/` y `main.py` las ejecuta e
 El significado de cada columna está en el [detalle técnico](docs/detalle_tecnico.md).
 
 <p align="center">
-  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: ETL de Calidad para Call Center" width="100%">
+  <img src="assets/diagrama_modelo_datos.svg" alt="Modelo de datos: Calidad de Llamadas" width="100%">
 </p>
 
 ## Indicadores
@@ -75,6 +81,10 @@ El significado de cada columna está en el [detalle técnico](docs/detalle_tecni
 El cálculo por cola de atención se explora en [`notebooks/sandbox_etl.ipynb`](notebooks/sandbox_etl.ipynb).
 
 ## Tecnologías
+
+<p align="center">
+  <img src="assets/herramientas.svg" alt="Panel de herramientas del proyecto" width="100%">
+</p>
 
 | Tecnología | Para qué se usa | Estado |
 | :--- | :--- | :--- |
@@ -123,10 +133,11 @@ Los resultados quedan en `data/processed/`.
 
 Los nombres, teléfonos y llamadas son referenciales. No se incluyen datos reales ni información confidencial de ninguna empresa.
 
-La portada es una ilustración de referencia.
+La portada es una ilustración de referencia. Los logos pertenecen a sus respectivos dueños y solo identifican las herramientas usadas.
 
 ## Documentación
 
+- **[Proceso](docs/proceso.md)**: alcance, responsables, actividades, decisiones y excepciones
 - **[Detalle técnico](docs/detalle_tecnico.md)**: columnas, reglas de limpieza y etapas del proceso
 
 ## Autor
