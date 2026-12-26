@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sombra" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#94A3B8"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="46" fill="#0F172A" font-size="21" font-weight="700">Arquitectura de la solución</text>
+  <text x="40" y="70" fill="#64748B" font-size="13.5">Pipeline modular en Python: cada etapa vive en su propio archivo</text>
+  <g filter="url(#sombra)"><rect x="40" y="118" width="206" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="40" y="132" width="4" height="104" rx="2" fill="#475569"/>
+  <g transform="translate(58,134)"><rect width="34" height="34" rx="9.0" fill="#475569" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></g></g>
+  <text x="104" y="156" fill="#0F172A" font-size="15" font-weight="700">Excel</text>
+  <text x="60" y="188" fill="#475569" font-size="12.5">data/raw/</text>
+  <text x="60" y="207" fill="#475569" font-size="12.5">2 archivos .xlsx</text>
+  <g filter="url(#sombra)"><rect x="263" y="118" width="206" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="263" y="132" width="4" height="104" rx="2" fill="#0891B2"/>
+  <g transform="translate(281,134)"><rect width="34" height="34" rx="9.0" fill="#0891B2" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#0891B2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5"/><path d="M5 15v4h14v-4"/></g></g>
+  <text x="327" y="156" fill="#0F172A" font-size="15" font-weight="700">Extracción</text>
+  <text x="283" y="188" fill="#475569" font-size="12.5">src/extraction.py</text>
+  <text x="283" y="207" fill="#475569" font-size="12.5">pandas · openpyxl</text>
+  <path d="M246,184.0 L263,184.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="486" y="118" width="206" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="486" y="132" width="4" height="104" rx="2" fill="#7C3AED"/>
+  <g transform="translate(504,134)"><rect width="34" height="34" rx="9.0" fill="#7C3AED" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/><circle cx="12" cy="12" r="6.5"/></g></g>
+  <text x="550" y="156" fill="#0F172A" font-size="15" font-weight="700">Transformación</text>
+  <text x="506" y="188" fill="#475569" font-size="12.5">src/transformation.py</text>
+  <text x="506" y="207" fill="#475569" font-size="12.5">pandas · re</text>
+  <path d="M469,184.0 L486,184.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="709" y="118" width="206" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="709" y="132" width="4" height="104" rx="2" fill="#2563EB"/>
+  <g transform="translate(727,134)"><rect width="34" height="34" rx="9.0" fill="#2563EB" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></g>
+  <text x="773" y="156" fill="#0F172A" font-size="15" font-weight="700">Carga</text>
+  <text x="729" y="188" fill="#475569" font-size="12.5">src/load.py</text>
+  <text x="729" y="207" fill="#475569" font-size="12.5">Filtra y exporta</text>
+  <path d="M692,184.0 L709,184.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="932" y="118" width="206" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="932" y="132" width="4" height="104" rx="2" fill="#16A34A"/>
+  <g transform="translate(950,134)"><rect width="34" height="34" rx="9.0" fill="#16A34A" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><rect x="6" y="11" width="3" height="7" rx="0.6"/><rect x="11" y="6" width="3" height="12" rx="0.6"/><rect x="16" y="9" width="3" height="9" rx="0.6"/></g></g>
+  <text x="996" y="156" fill="#0F172A" font-size="15" font-weight="700">CSV</text>
+  <text x="952" y="188" fill="#475569" font-size="12.5">data/processed/</text>
+  <text x="952" y="207" fill="#475569" font-size="12.5">2 archivos .csv</text>
+  <path d="M915,184.0 L932,184.0" fill="none" stroke="#94A3B8" stroke-width="1.8" marker-end="url(#flecha)"/>
+  <g filter="url(#sombra)"><rect x="263" y="304" width="652" height="84" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/></g>
+  <rect x="263" y="318" width="4" height="56" rx="2" fill="#D97706"/>
+  <g transform="translate(281,320)"><rect width="34" height="34" rx="9.0" fill="#D97706" fill-opacity="0.12"/><g transform="translate(5.0,5.0) scale(1.000)" fill="none" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></g></g>
+  <text x="327" y="342" fill="#0F172A" font-size="15" font-weight="700">main.py</text>
+  <text x="283" y="374" fill="#475569" font-size="12.5">Ejecuta los tres módulos en orden</text>
+  <path d="M366.0,304 L366.0,250" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#flecha)"/>
+  <path d="M589.0,304 L589.0,250" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#flecha)"/>
+  <path d="M812.0,304 L812.0,250" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#flecha)"/>
+</svg>
